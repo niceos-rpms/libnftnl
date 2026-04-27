@@ -1,0 +1,100 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:libnftnl:libnftnl:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "gcc",
+      "make",
+      "pkgconfig",
+      "pkgconfig(libmnl)"
+    ],
+    "Requires": [
+      "libnftnl = 1.3.1-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/libnftnl@1.3.1-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "2e7aee03b1933820e7f53b6a56ef16880a332e9290424995f620f32f3886a61f",
+  "metadata_format": 2,
+  "package_dir": "libnftnl",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/libnftnl.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "libnftnl-1.3.1.tar.xz",
+        "gost12": "eeb03075001e956a550a0d26a69fe676f7e2fb79f1eea1b66b02f51bc42a7f72",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "libnftnl-1.3.1.tar.xz",
+        "remote_url": "https://netfilter.org/projects/libnftnl/files/libnftnl-1.3.1.tar.xz",
+        "sha256": "607da28dba66fbdeccf8ef1395dded9077e8d19f2995f9a4d45a9c2f0bcffba8",
+        "size": 349096,
+        "token": "https://netfilter.org/projects/libnftnl/files/libnftnl-1.3.1.tar.xz",
+        "wanted": "libnftnl-1.3.1.tar.xz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "1.3.1-1",
+    "gost12": "c29baaa1a82c3271c1a369bef052bc2854303db0b97f31b480d65164d569e58e",
+    "license": "GPL-2.0-or-later",
+    "name_tag": "libnftnl",
+    "preprocessed_sha256": "56515a79d6b2cc3167ab17f0a3ff790024271bba430434045c25f96582fe4ef7",
+    "release": "1",
+    "sha256": "31913129188363a1669d4c11c015c18474b4c74ab4cae8cd8417adc9fc5a765f",
+    "summary": "The libnftnl library provides an API for managing netfilter firewall rules",
+    "url": "http://netfilter.org/projects/libnftnl",
+    "version": "1.3.1"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "netfilter.org"
+    ]
+  }
+}
